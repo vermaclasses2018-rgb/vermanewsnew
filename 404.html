@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | VERMA NEWS</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/x-icon" href="logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900 min-h-screen flex items-center justify-center">
+    
+    <div class="text-center px-4">
+        <div class="mb-8 animate-bounce">
+            <i class="fas fa-exclamation-triangle text-yellow-400 text-8xl"></i>
+        </div>
+        
+        <h1 class="text-6xl md:text-8xl font-bold text-white mb-4">404</h1>
+        <h2 class="text-2xl md:text-4xl font-bold text-white mb-6">Page Not Found</h2>
+        
+        <p class="text-gray-300 text-lg mb-8 max-w-md mx-auto">
+            Sorry, the page you're looking for doesn't exist or has been moved.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/index.html" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition transform hover:scale-105">
+                <i class="fas fa-home mr-2"></i>Go to Homepage
+            </a>
+            <button onclick="history.back()" class="bg-gray-600 hover:bg-gray-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition transform hover:scale-105">
+                <i class="fas fa-arrow-left mr-2"></i>Go Back
+            </button>
+        </div>
+        
+        <div class="mt-12">
+            <p class="text-gray-400 mb-4">You might be looking for:</p>
+            <div class="flex flex-wrap gap-3 justify-center">
+                <a href="/index.html#latest-news" class="text-blue-300 hover:text-blue-200 transition">
+                    <i class="fas fa-newspaper mr-1"></i>News
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="/index.html#latest-jobs" class="text-green-300 hover:text-green-200 transition">
+                    <i class="fas fa-briefcase mr-1"></i>Jobs
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="/index.html#latest-results" class="text-yellow-300 hover:text-yellow-200 transition">
+                    <i class="fas fa-trophy mr-1"></i>Results
+                </a>
+                <span class="text-gray-600">|</span>
+                <a href="/index.html#latest-answer-keys" class="text-red-300 hover:text-red-200 transition">
+                    <i class="fas fa-key mr-1"></i>Answer Keys
+                </a>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

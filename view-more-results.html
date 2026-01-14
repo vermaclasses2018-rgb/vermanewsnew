@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Results - VERMA NEWS</title>
+    <meta name="description" content="Browse all latest results from VERMA NEWS">
+    <meta name="google-adsense-account" content="ca-pub-2191457384978539">
+    <link rel="icon" type="image/x-icon" href="logo.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191457384978539" crossorigin="anonymous"></script>
+</head>
+<body class="bg-gray-50">
+    <header class="main-header py-4">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <i class="fas fa-newspaper text-yellow-400 text-4xl"></i>
+                    <div>
+                        <h1 class="logo-text text-white">VERMA NEWS</h1>
+                        <p class="text-sm text-gray-200">Your Trusted News Source</p>
+                    </div>
+                </a>
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="index.html" class="text-white hover:text-yellow-400 transition"><i class="fas fa-home mr-1"></i>Home</a>
+                    <a href="view-more-news.html" class="text-white hover:text-yellow-400 transition"><i class="far fa-newspaper mr-1"></i>News</a>
+                    <a href="view-more-jobs.html" class="text-white hover:text-yellow-400 transition"><i class="fas fa-briefcase mr-1"></i>Jobs</a>
+                    <a href="view-more-results.html" class="text-yellow-400 font-bold"><i class="fas fa-chart-line mr-1"></i>Results</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <div class="bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex items-center text-sm text-gray-600">
+                <a href="index.html" class="hover:text-blue-600"><i class="fas fa-home mr-1"></i>Home</a>
+                <i class="fas fa-chevron-right mx-2 text-gray-400"></i>
+                <span class="text-blue-600 font-semibold">All Results</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-1 space-y-6">
+                <div class="bg-gradient-to-br from-green-500 to-blue-500 rounded-xl p-6 text-white shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-bell mr-2"></i>Stay Connected</h3>
+                    <div class="space-y-3">
+                        <a id="whatsappLink" href="#" target="_blank" class="block bg-white/20 hover:bg-white/30 backdrop-blur-sm rounded-lg p-3 transition transform hover:scale-105">
+                            <i class="fab fa-whatsapp text-2xl mr-3"></i><span class="font-semibold">Join WhatsApp Channel</span>
+                        </a>
+                        <a id="telegramLink" href="#" target="_blank" class="block bg-white/20 hover:bg-white/30 backdrop-blur-sm rounded-lg p-3 transition transform hover:scale-105">
+                            <i class="fab fa-telegram text-2xl mr-3"></i><span class="font-semibold">Join Telegram Channel</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="bg-gradient-to-r from-red-500 to-pink-500 text-white text-center py-2 text-sm font-bold"><i class="fas fa-ad mr-1"></i>Advertisement</div>
+                    <div class="p-4"><a href="https://aicdm.in" target="_blank"><img src="banner3.jpeg" alt="Advertisement" class="w-full h-auto rounded-lg hover:opacity-90 transition" /></a></div>
+                </div>
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-center py-2 text-sm font-bold"><i class="fas fa-ad mr-1"></i>Advertisement</div>
+                    <div class="p-4"><a href="https://aicdm.in" target="_blank"><img src="aicdm-ad3.jpeg" alt="Advertisement" class="w-full h-auto rounded-lg hover:opacity-90 transition" /></a></div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+                    <h1 class="text-3xl font-bold text-gray-800 mb-2 flex items-center"><i class="fas fa-chart-line text-purple-600 mr-3"></i>All Latest Results</h1>
+                    <p class="text-gray-600">Browse all results</p>
+                </div>
+                <div id="loadingState" class="flex items-center justify-center py-20"><div class="loading-spinner"></div></div>
+                <div id="resultsList" class="space-y-4"></div>
+                <div id="emptyState" class="hidden text-center py-20 bg-white rounded-xl shadow-md">
+                    <i class="fas fa-inbox text-6xl text-gray-300 mb-4"></i><p class="text-xl text-gray-600">No results available</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="bg-gray-800 text-white mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center space-x-3 mb-4">
+                <i class="fas fa-newspaper text-3xl text-yellow-400"></i>
+                <h3 class="text-2xl font-bold">VERMA NEWS</h3>
+            </div>
+            <p class="text-gray-400 mb-4">Your Trusted Source for Latest News, Jobs, Results & More</p>
+            <p class="text-sm text-gray-500">&copy; 2025 VERMA NEWS. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module">
+        import { ref, onValue, query, orderByChild } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js';
+        const db = window.firebaseDatabase;
+        
+        async function loadSocialLinks() {
+            const socialRef = ref(db, 'settings/social');
+            onValue(socialRef, (snapshot) => {
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    if (data.whatsapp) document.getElementById('whatsappLink').href = data.whatsapp;
+                    if (data.telegram) document.getElementById('telegramLink').href = data.telegram;
+                }
+            });
+        }
+        
+        function loadResults() {
+            const resultsRef = query(ref(db, 'results'), orderByChild('timestamp'));
+            onValue(resultsRef, (snapshot) => {
+                const loadingState = document.getElementById('loadingState');
+                const emptyState = document.getElementById('emptyState');
+                const resultsList = document.getElementById('resultsList');
+                loadingState.classList.add('hidden');
+                
+                if (!snapshot.exists()) {
+                    emptyState.classList.remove('hidden');
+                    return;
+                }
+                
+                const data = snapshot.val();
+                const items = Object.entries(data).map(([id, item]) => ({id, ...item}));
+                items.sort((a, b) => b.timestamp - a.timestamp);
+                
+                resultsList.innerHTML = items.map((item, index) => `
+                    <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition overflow-hidden border-l-4 border-purple-500">
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-800 text-xs font-semibold rounded-full">
+                                    <i class="fas fa-chart-line mr-1"></i>Result
+                                </span>
+                                ${item.category ? `<span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-semibold rounded-full">${item.category}</span>` : ''}
+                                <span class="px-3 py-1 bg-red-100 text-red-800 text-xs font-semibold rounded-full animate-pulse">
+                                    <i class="fas fa-fire mr-1"></i>New
+                                </span>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800 mb-3 hover:text-purple-600 transition">
+                                <a href="result-detail.html?id=${item.id}">${item.title}</a>
+                            </h2>
+                            <p class="text-gray-600 mb-4 line-clamp-2">${item.content}</p>
+                            ${item.links && item.links.length > 0 ? `
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    ${item.links.map(link => `
+                                        <a href="${link.url}" target="_blank" class="inline-flex items-center px-3 py-1 bg-purple-50 text-purple-600 text-sm rounded-lg hover:bg-purple-100 transition">
+                                            <i class="fas fa-external-link-alt mr-2"></i>${link.label}
+                                        </a>
+                                    `).join('')}
+                                </div>
+                            ` : ''}
+                            <div class="flex items-center justify-between pt-4 border-t">
+                                <div class="flex items-center gap-4 text-sm text-gray-500">
+                                    <span><i class="far fa-calendar mr-1"></i>${new Date(item.timestamp).toLocaleDateString('en-IN')}</span>
+                                    <span><i class="far fa-eye mr-1"></i>${item.views || 0} views</span>
+                                </div>
+                                <a href="result-detail.html?id=${item.id}" class="inline-flex items-center px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg transition text-sm font-semibold">
+                                    View Details<i class="fas fa-arrow-right ml-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    ${index === 4 ? `<div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="bg-gradient-to-r from-orange-500 to-red-500 text-white text-center py-2 text-sm font-bold"><i class="fas fa-ad mr-1"></i>Advertisement</div>
+                        <div class="p-4"><a href="https://aicdm.in" target="_blank"><img src="aicdm-ad2.jpeg" alt="Advertisement" class="w-full h-auto rounded-lg hover:opacity-90 transition" /></a></div>
+                    </div>` : ''}
+                    ${index === 9 ? `<div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="bg-gradient-to-r from-teal-500 to-cyan-500 text-white text-center py-2 text-sm font-bold"><i class="fas fa-ad mr-1"></i>Advertisement</div>
+                        <div class="p-4"><a href="https://aicdm.in" target="_blank"><img src="aicdm-ad3.jpeg" alt="Advertisement" class="w-full h-auto rounded-lg hover:opacity-90 transition" /></a></div>
+                    </div>` : ''}
+                `).join('');
+            });
+        }
+        
+        loadSocialLinks();
+        loadResults();
+    </script>
+</body>
+</html>

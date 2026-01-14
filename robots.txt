@@ -1,0 +1,34 @@
+# Robots.txt for VERMA NEWS
+# Updated: 2026-01-13
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://vermanewsupdate.netlify.app/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+Disallow: /admin.html
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+Disallow: /admin.html
+
+# Social media crawlers
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /

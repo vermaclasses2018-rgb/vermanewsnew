@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Main Category Pages -->
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/view-more-news.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/view-more-jobs.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/view-more-results.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/view-more-answer-keys.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 
+    DYNAMIC CONTENT URLS WILL BE ADDED HERE
+    
+    After adding content through admin panel, regenerate sitemap using:
+    1. Open browser console on any page
+    2. Import sitemap-generator.js as module
+    3. Run: await downloadSitemap()
+    4. Replace this file with generated sitemap.xml
+    
+    OR use the auto-generation feature in admin panel (if implemented)
+  -->
+
+  <!-- Example URL structure for dynamic content:
+  
+  <url>
+    <loc>https://vermanewsupdate.netlify.app/news/bseb-10th-result-2026-declared</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://example.com/image.jpg</image:loc>
+      <image:title>BSEB 10th Result 2026 Declared</image:title>
+    </image:image>
+    <news:news>
+      <news:publication>
+        <news:name>VERMA NEWS</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-13T10:00:00Z</news:publication_date>
+      <news:title>BSEB 10th Result 2026 Declared</news:title>
+    </news:news>
+  </url>
+  
+  -->
+
+</urlset>
